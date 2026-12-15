@@ -35,6 +35,10 @@ Bifolio sẽ có biểu tượng riêng, mở trong cửa sổ riêng từ Launc
 - **Giá coin**: vào Cài đặt → Giá, dán key miễn phí của CoinMarketCap (tạo ở coinmarketcap.com/api). Không có key thì app dùng API công khai, rất nhanh hết hạn mức.
 - **Telegram, AI**: cấu hình trong Cài đặt. Mỗi người dùng bot Telegram của riêng mình.
 
+## Đồng bộ giữa hai máy
+
+Muốn dùng trên một máy chính (ví dụ Mac) mà bot Telegram và điện thoại vẫn chạy khi máy đó tắt: cài Bifolio trên một máy luôn bật, mở Cài đặt → Đồng bộ ở đó và chọn "Máy này là máy chủ"; trên máy chính chọn "Nối tới máy chủ", nhập địa chỉ và mã. Máy chính giữ bản đầy đủ, dùng được cả khi máy chủ tắt; bot và nhắc việc chạy trên máy chủ. Máy chủ phải mở được từ máy chính bằng `https://` (ví dụ qua `tailscale serve`); hai máy phải cùng phiên bản.
+
 ## Cập nhật
 
 Chạy lại đúng lệnh cài. Dữ liệu được giữ nguyên.
